@@ -137,6 +137,8 @@ jobs:
       fail-fast: false
       matrix:
         branch: ${{fromJson(needs.setup.outputs.branchs)}}
+        include:
+          - branch: main
     container:
       image: openwrt/sdk:x86-64-main
       volumes:
