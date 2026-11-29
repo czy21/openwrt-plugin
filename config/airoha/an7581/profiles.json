@@ -1,0 +1,18 @@
+{
+  "arch_packages": "aarch64_cortex-a53",
+  "profiles": {
+    "nokia_xg-040g-md": {
+      "user_configs": [],
+      "user_packages": [
+        "{{ simple_128M | join(' ') }}"
+      ]
+    },
+    "nokia_xg-040g-md-ubi": {
+      "user_configs": [],
+      "user_packages": [
+        "{{ simple_128M | join(' ') }}"
+      ]
+    }
+  },
+  "target": "airoha/an7581"
+}
