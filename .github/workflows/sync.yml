@@ -142,7 +142,6 @@ jobs:
     container:
       image: openwrt/sdk:x86-64-main
       volumes:
-        - openwrt-sdk-x86-64-${{ matrix.branch }}-${{ github.run_id }}:/builder
         - openwrt-share:/data/
       options: --user root --privileged --pull always
     steps:
@@ -238,17 +237,3 @@ jobs:
                       --artifact-ext ${{ steps.set_env.outputs.download_dir }}/immortalwrt \
                       --package-rel ${{ steps.set_env.outputs.artifact_package_rel }} \
                       --package-merge-name plugin | xargs -r rm -fv
-
-  clean:
-    name: Clean
-    runs-on: self-hosted
-    needs: [setup,mirror]
-    strategy:
-      fail-fast: false
-      matrix:
-        branch: ${{fromJson(needs.setup.outputs.branchs)}}
-        include:
-          - branch: main
-    if: always()
-    steps:
-      - run: docker volume rm openwrt-sdk-x86-64-${{ matrix.branch }}-${{ github.run_id }} || true

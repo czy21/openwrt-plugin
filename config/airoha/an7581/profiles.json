@@ -4,13 +4,13 @@
     "nokia_xg-040g-md": {
       "user_configs": [],
       "user_packages": [
-        "{{ simple_128M | join(' ') }}"
+        "{{ simple | join(' ') }}"
       ]
     },
     "nokia_xg-040g-md-ubi": {
       "user_configs": [],
       "user_packages": [
-        "{{ simple_128M | join(' ') }}"
+        "{{ simple | join(' ') }}"
       ]
     }
   },
