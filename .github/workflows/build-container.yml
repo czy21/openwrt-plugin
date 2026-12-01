@@ -16,4 +16,4 @@ jobs:
     with: 
       version: ${{ inputs.version }}
       targets: ${{ inputs.targets }}
-    
+    secrets: inherit
