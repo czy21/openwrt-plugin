@@ -106,6 +106,7 @@ jobs:
           )
           
           mkdir -p .github/workflows
+          rm -rfv .github/workflows/build-*
           cp -rfv feeds/main/.github/workflows/build-* .github/workflows/ 2>/dev/null || true
 
           for file in "${main_files[@]}"; do
