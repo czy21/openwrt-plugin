@@ -1,6 +1,6 @@
 --- a/target/linux/mediatek/filogic/base-files/etc/board.d/02_network
 +++ b/target/linux/mediatek/filogic/base-files/etc/board.d/02_network
-@@ -64,6 +64,8 @@ mediatek_setup_interfaces()
+@@ -67,6 +67,8 @@ mediatek_setup_interfaces()
  	globitel,bt-r320|\
  	huasifei,wh3000r-nand|\
  	jcg,q30-pro|\
@@ -12,7 +12,7 @@
 
 --- a/target/linux/mediatek/filogic/base-files/etc/hotplug.d/ieee80211/11_fix_wifi_mac
 +++ b/target/linux/mediatek/filogic/base-files/etc/hotplug.d/ieee80211/11_fix_wifi_mac
-@@ -144,6 +144,11 @@ case "$board" in
+@@ -148,6 +148,11 @@ case "$board" in
  		[ "$PHYNBR" = "0" ] && macaddr_add $base_mac 2 > /sys${DEVPATH}/macaddress
  		[ "$PHYNBR" = "1" ] && macaddr_add $base_mac 3 > /sys${DEVPATH}/macaddress
  		;;
@@ -27,7 +27,7 @@
 
 --- a/target/linux/mediatek/filogic/base-files/lib/upgrade/platform.sh
 +++ b/target/linux/mediatek/filogic/base-files/lib/upgrade/platform.sh
-@@ -162,6 +162,7 @@ platform_do_upgrade() {
+@@ -192,6 +192,7 @@ platform_do_upgrade() {
  	h3c,magic-nx30-pro|\
  	imou,hx21|\
  	jcg,q30-pro|\
@@ -35,7 +35,7 @@
  	jdcloud,re-cp-03|\
  	konka,komi-a31|\
  	mediatek,mt7981-rfb|\
-@@ -408,6 +409,7 @@ platform_check_image() {
+@@ -455,6 +456,7 @@ platform_check_image() {
  	globitel,bt-r320|\
  	h3c,magic-nx30-pro|\
  	jcg,q30-pro|\
@@ -46,7 +46,7 @@
 
 --- a/target/linux/mediatek/image/filogic.mk
 +++ b/target/linux/mediatek/image/filogic.mk
-@@ -2162,6 +2162,48 @@ define Device/jcg_q30-pro
+@@ -2416,6 +2416,48 @@ define Device/jcg_q30-pro
  endef
  TARGET_DEVICES += jcg_q30-pro
  
