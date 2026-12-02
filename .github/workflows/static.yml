@@ -9,7 +9,7 @@ jobs:
     container:
       image: openwrt/imagebuilder:x86-64-main
       volumes:
-        - openwrt-share:/data/
+        - openwrt-archive:/data/
       options: --user root --privileged --pull always
     steps:
       - name: Checkout
