@@ -3,14 +3,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=caddy
-PKG_VERSION:=2.11.4
+PKG_VERSION:=2.11.7
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/caddyserver/caddy/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=2c3d02078286a6282cdb4d1d8744077788d556659dac0b64d8ed5886a7e5aeb9
+PKG_HASH:=86e39de5fa0bc433a9cd574a00e7751059903401f3389c61f8937fd0ad0180f5
 
-PKG_LICENSE=Apache-2.0
+PKG_LICENSE:=Apache-2.0
 PKG_LICENSE_FILES:=LICENSE
 PKG_MAINTAINER:=Bruce Chen <a805899926@gmail.com>
 
@@ -19,7 +19,6 @@ PKG_BUILD_PARALLEL:=1
 PKG_BUILD_FLAGS:=no-mips16
 
 GO_PKG:=github.com/caddyserver/caddy/v2
-GO_PKG_TAGS:=nobadger,nomysql,nopgx
 GO_PKG_LDFLAGS:=-w -s
 GO_PKG_LDFLAGS_X:=$(GO_PKG).CustomVersion=$(PKG_VERSION)
 GO_PKG_EXCLUDES:=caddytest/
