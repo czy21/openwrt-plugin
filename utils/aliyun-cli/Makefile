@@ -23,7 +23,7 @@ GO_PKG:=github.com/aliyun/aliyun-cli/v3
 GO_PKG_LDFLAGS_X:=$(GO_PKG)/cli.Version=$(PKG_VERSION)
 
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/golang/golang-package.mk
+include ../../lang/golang/golang-package.mk
 
 define Package/aliyun-cli
   SECTION:=utils
