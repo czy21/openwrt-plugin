@@ -28,7 +28,7 @@ GO_PKG_LDFLAGS_X:=$(GO_PKG)/pkg/version.Version=$(PKG_VERSION) \
 		$(GO_PKG)/pkg/version.BuildDate=$(TRAEFIK_BUILD_DATE)
 
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/golang/golang-package.mk
+include ../../lang/golang/golang-package.mk
 
 TAR_CMD=$(HOST_TAR) -C $(1) $(TAR_OPTIONS)
 
