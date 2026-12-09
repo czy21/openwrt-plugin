@@ -25,7 +25,7 @@ REGCLIENT_VERSION_PKG:=github.com/regclient/regclient/internal/version
 GO_PKG_LDFLAGS_X:=$(REGCLIENT_VERSION_PKG).vcsTag=$(REGCLIENT_VERSION_TAG)
 
 include $(INCLUDE_DIR)/package.mk
-include $(TOPDIR)/feeds/packages/lang/golang/golang-package.mk
+include ../../lang/golang/golang-package.mk
 
 define Package/regclient
   SECTION:=utils

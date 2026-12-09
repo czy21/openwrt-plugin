@@ -96,13 +96,6 @@ if [ "$1" == "update" ];then
   sparse_checkout_main
   sparse_checkout_official
 
-  find -name 'Makefile' -type f -not -path './feeds/*' -print0 | while IFS= read -r -d '' t;do
-    sed -i \
-        -e "s|include ../../luci.mk|include $\(TOPDIR\)/feeds/luci/luci.mk|g" \
-        -e "s|include ../../packages/|include $\(TOPDIR\)/feeds/packages/|g" \
-        $t
-  done
-
   find -name 'zh-cn' -type d -not -path './feeds/*' -print0 | while IFS= read -r -d '' s;do
     t=$(dirname $s)/zh_Hans
     rm -rf $t && mv -v "$s" "$t"
