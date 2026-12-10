@@ -3,6 +3,7 @@
     "simple": [
       "-dnsmasq",
       "kmod-tcp-bbr",
+      "kmod-macvlan",
       "kmod-nf-tproxy",
       "kmod-nf-socket",
       "kmod-ipt-ipset",
@@ -82,6 +83,7 @@
     "simple_128M": [
       "-dnsmasq",
       "kmod-tcp-bbr",
+      "kmod-macvlan",
       "kmod-nft-tproxy",
       "kmod-nft-socket",
       "kmod-ipt-ipset",
@@ -123,19 +125,15 @@
       "python3",
       "python3-bcrypt",
       "python3-venv",
-      "rsync",
+      "rsyncd",
       "msmtp",
       "luci-app-aria2",
       "ariang",
       "luci-app-ksmbd",
       "luci-app-nfs",
-      "aliyun-cli"
+      "aliyun-cli",
+      "regclient"
     ],
-    "docker": [
-      "kmod-macvlan",
-      "dockerd",
-      "docker-compose",
-      "luci-app-dockerman"
-    ]
+    "docker": []
   }
 }
