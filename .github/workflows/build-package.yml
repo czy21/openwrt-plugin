@@ -16,6 +16,14 @@ on:
           - https://downloads.openwrt.org
           - https://mirrors.ustc.edu.cn/openwrt
           - https://openwrt-dlc.czy21.com/openwrt
+      feed_src: 
+        type: choice
+        required: true
+        default: plugin
+        options: 
+          - plugin
+          - helloworld
+          - passwall
       packages:
         type: string
         description: "packages: adguardhome dnsproxy"
@@ -27,5 +35,6 @@ jobs:
     uses: czy21/share/.github/workflows/openwrt-build-package.yml@main
     with: 
       mirror: ${{ inputs.mirror || 'https://openwrt-dlc.czy21.com/openwrt' }}
+      feed_src: ${{ inputs.feed_src || 'plugin' }}
       packages: ${{ inputs.packages }}
       debug: ${{ inputs.debug || false }}
