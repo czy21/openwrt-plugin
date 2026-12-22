@@ -36,10 +36,12 @@ jobs:
       - name: Checkout openwrt-download-page
         uses: actions/checkout@v6
         with: 
-          repository: aparcar/openwrt-download-page
+          repository: openwrt/downloads-openwrt-org
           path: feeds/openwrt-download-page
+          ref: cgi-style
 
       - name: Deploy openwrt-download-page to OpenWrt Download Server
         shell: su buildbot -c "bash {0}"
         run: |
-          cp -rv feeds/openwrt-download-page/dir-index.cgi /data/download/
+          cp -v feeds/openwrt-download-page/{logo.svg,dir-index.cgi,style.css,make-release-index-page.sh} /data/download/
+          REPO_ROOT=/data/download/releases bash /data/download/make-release-index-page.sh > /data/download/index.html
