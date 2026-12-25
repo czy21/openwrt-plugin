@@ -1,6 +1,6 @@
 --- a/package/boot/uboot-mediatek/Makefile
 +++ b/package/boot/uboot-mediatek/Makefile
-@@ -505,6 +505,18 @@ define U-Boot/mt7981_jcg_q30-pro
+@@ -517,6 +517,18 @@ define U-Boot/mt7981_jcg_q30-pro
    DEPENDS:=+trusted-firmware-a-mt7981-spim-nand-ddr3
  endef
  
@@ -19,7 +19,7 @@
  define U-Boot/mt7981_konka_komi-a31
    NAME:=Konka KOMI A31
    BUILD_SUBTARGET:=filogic
-@@ -1322,6 +1334,7 @@ UBOOT_TARGETS := \
+@@ -1335,6 +1347,7 @@ UBOOT_TARGETS := \
  	mt7981_h3c_magic-nx30-pro \
  	mt7981_imou_hx21 \
  	mt7981_jcg_q30-pro \
@@ -30,7 +30,7 @@
 
 --- a/package/boot/uboot-tools/uboot-envtools/files/mediatek_filogic
 +++ b/package/boot/uboot-tools/uboot-envtools/files/mediatek_filogic
-@@ -39,6 +39,7 @@ cudy,wr3000p-v1-ubootmod|\
+@@ -40,6 +40,7 @@ cudy,wr3000p-v1-ubootmod|\
  h3c,magic-nx30-pro|\
  imou,hx21|\
  jcg,q30-pro|\

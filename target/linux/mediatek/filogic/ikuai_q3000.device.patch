@@ -27,7 +27,7 @@
 
 --- a/target/linux/mediatek/filogic/base-files/lib/upgrade/platform.sh
 +++ b/target/linux/mediatek/filogic/base-files/lib/upgrade/platform.sh
-@@ -137,6 +137,7 @@ platform_do_upgrade() {
+@@ -138,6 +138,7 @@ platform_do_upgrade() {
  	h3c,magic-nx30-pro|\
  	imou,hx21|\
  	jcg,q30-pro|\
@@ -35,7 +35,7 @@
  	jdcloud,re-cp-03|\
  	konka,komi-a31|\
  	mediatek,mt7981-rfb|\
-@@ -378,6 +379,7 @@ platform_check_image() {
+@@ -380,6 +381,7 @@ platform_check_image() {
  	globitel,bt-r320|\
  	h3c,magic-nx30-pro|\
  	jcg,q30-pro|\
@@ -46,7 +46,7 @@
 
 --- a/target/linux/mediatek/image/filogic.mk
 +++ b/target/linux/mediatek/image/filogic.mk
-@@ -2058,6 +2058,48 @@ define Device/jcg_q30-pro
+@@ -2071,6 +2071,48 @@ define Device/jcg_q30-pro
  endef
  TARGET_DEVICES += jcg_q30-pro
  
